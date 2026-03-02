@@ -4,6 +4,12 @@ function UserCard({ name, email }) {
     .split(" ")
     .map((n) => n[0])
     .join("");
+  const getAvatarColor = (name) => {
+    const charCode = name.charCodeAt(0);
+    if (charCode % 3 === 0) return "#1e40af"; // สีน้ำเงิน
+    if (charCode % 3 === 1) return "#059669"; // สีเขียว
+    return "#bea0f4"; // สีม่วง
+  };
 
   return (
     <div
@@ -22,7 +28,7 @@ function UserCard({ name, email }) {
         style={{
           width: "40px",
           height: "40px",
-          background: "#1e40af",
+          background: getAvatarColor(name),
           color: "white",
           borderRadius: "50%",
           display: "flex",
