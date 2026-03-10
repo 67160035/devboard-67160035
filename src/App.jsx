@@ -4,7 +4,28 @@ import PostList from "./components/PostList";
 import UserCard from "./components/UserCard";
 import AddPostForm from "./components/AddPostForm";
 
-const INITIAL_POSTS = [];
+const INITIAL_POSTS = [
+  {
+    id: 1,
+    title: "React คืออะไร?",
+    body: "React เป็น library สำหรับสร้าง UI ที่ทำให้ code อ่านง่ายและดูแลรักษาได้",
+  },
+  {
+    id: 2,
+    title: "ทำไมต้องใช้ Components?",
+    body: "Components ช่วยให้เราแบ่ง UI ออกเป็นชิ้นเล็ก ๆ ที่ reuse ได้",
+  },
+  {
+    id: 3,
+    title: "JSX คืออะไร?",
+    body: "JSX คือ syntax ที่ช่วยให้เราเขียน HTML ใน JavaScript ได้อย่างสะดวก",
+  },
+  {
+    id: 4,
+    title: "Props ทำงานอย่างไร?",
+    body: "Props คือ argument ที่ส่งให้ component เหมือนกับการส่งพารามิเตอร์ให้ฟังก์ชัน",
+  },
+];
 
 const USERS = [
   { id: 1, name: "สมชาย ใจดี", email: "somchai@dev.com" },
